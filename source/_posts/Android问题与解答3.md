@@ -201,7 +201,7 @@ public class ContactsHelper {
 
 ### <span id = "changeText"> 自定义字体</span>
 
-方法1.此方法多次使用出现卡顿
+方法1.此方法多次使用会出现卡顿
 
 ```
 	在main下新建assets/fonts,将字体放到fonts文件夹下
@@ -232,7 +232,7 @@ public class FontCache {
 
 }
 ```
- 自定义平pingfang字体
+ 自定义平PingFang字体
  
 ```
 public class PingFangTextView extends android.support.v7.widget.AppCompatTextView {
@@ -261,4 +261,3 @@ public class PingFangTextView extends android.support.v7.widget.AppCompatTextVie
     }
 }
 ```
-

@@ -9,14 +9,14 @@ categories:
 ![](https://zccguagua.oss-cn-hangzhou.aliyuncs.com/images/blog/cover/ins_06.jpg "Image")
 
 ### 1.开始
-一上来模仿爬取豆瓣的排行榜使用beautifulSoup库抓取，发现无法抓取到。分析网页代码发现音乐榜单的是iframe的嵌套
+一上来模仿爬取豆瓣的排行榜使用beautifulSoup库抓取，发现无法抓取到。分析网页代码发现音乐榜单是iframe嵌套
 需要使用selenium库
 
 ### 2.selenium
 
 [selenium官网](https://selenium-python.readthedocs.io/ "selenium")
 
-需要根据自己浏览器的版本下载对应的驱动包，讲驱动包放在python.exe同一个文件夹，我的放在Anaconda3文件夹下
+需要根据自己浏览器的版本下载对应的驱动包，将驱动包放在python.exe同一个文件夹，我的放在Anaconda3文件夹下
 
 ps:谷歌浏览器在地址栏输入chrome://version/ 即可查看版本
 

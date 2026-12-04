@@ -10,10 +10,10 @@ categories:
 ![](https://zccguagua.oss-cn-hangzhou.aliyuncs.com/images/blog/cover/songshu.jpg "Image")
 
 [1.选择筛选元素](#question_01)
-[2.增加&移出元素](#question_02)
-[3.页面无操作是定时](#question_03)
+[2.增加&移除元素](#question_02)
+[3.页面无操作时定时](#question_03)
 [4.按钮冻结指定时间](#question_04)
-[5.setTime函数带多个参数](#question_05)
+[5.setTimeout函数带多个参数](#question_05)
 [6.传递select的值(赋值)](#question_06)
 [7.手机电话号码验证](#question_07)
 [8.通过自定义属性定位](#question_08)
@@ -55,7 +55,7 @@ categories:
 ```
 
 
- ### <span id="question_03">页面无操作是定时</span>
+ ### <span id="question_03">页面无操作时定时</span>
 
  ```
     //方法一
@@ -79,7 +79,7 @@ categories:
     }
 ```
 
- ### <span id="question_05">setTime函数带多个参数</span>
+ ### <span id="question_05">setTimeout函数带多个参数</span>
 
  ```
     setTimeout(function () {
@@ -139,6 +139,6 @@ $("#id").data("key", "value");
  ```
  ### <span id="question_11">配置</span>
 
-[webstrom配置less](https://www.cnblogs.com/hewasdrunk/p/7271700.html)
+[Webstorm配置less](https://www.cnblogs.com/hewasdrunk/p/7271700.html)
 
-[webstorm配置Autoprefixer](https://www.cnblogs.com/summerXll/p/6516627.html)
+[Webstorm配置Autoprefixer](https://www.cnblogs.com/summerXll/p/6516627.html)

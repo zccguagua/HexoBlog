@@ -26,7 +26,7 @@ gitlab占用内存和消耗过高，可替换成低功耗的**gitea**
 sudo yum install -y curl policycoreutils-python openssh-server
 ```
 
-2. 依次运行一下命令，配置SSH服务
+2. 依次运行以下命令，配置SSH服务
 
 ```
 sudo systemctl start sshd //启动SSH服务

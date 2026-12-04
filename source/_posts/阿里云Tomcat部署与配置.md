@@ -46,7 +46,7 @@ java -version
 tar -zxvf apache-tomcat-8.5.72.tar.gz
 ```
 
-进入tomcat路径/bin
+ 进入 tomcat 安装目录下的 bin 目录
 ```
  ./startup.sh //启动命令
  ./shutdown.sh //停止命令
@@ -112,12 +112,8 @@ curl ip:端口号
                 keystorePass="证书密码" />
 ```
 
-Mysql安装级部署参考下面链接
+Mysql安装及部署参考下面链接
 [阿里云服务器配置Mysql](https://blog.csdn.net/sihai12345/article/details/73381151?tdsourcetag=s_pcqq_aiomsg)
 
  ### 挂载磁盘
 [挂载磁盘](https://www.ctyun.cn/document/10000019/10033639)
-
-
-
-

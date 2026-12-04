@@ -153,8 +153,8 @@ compile 'com.leon:lsettingviewlibrary:1.7.0'
 This Gradle plugin requires a newer IDE able to request IDE model level 3 报错。
 
 解决方法：
-（1）： 升级android studio IDE的版本。
-（2）：在项目的gradle.properties配置文件中加入以下这句：
+（1）升级android studio IDE的版本。
+（2）在项目的gradle.properties配置文件中加入以下这句：
       gradle.properties中：android.injected.build.model.only.versioned = 3
 ```
 ```
@@ -258,5 +258,3 @@ webSettings.setLoadWithOverviewMode(true);
          return null;
      }
 ```
-
-

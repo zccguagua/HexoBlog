@@ -11,7 +11,7 @@ categories:
 ### 前言
 安卓端实现视频直播/观看，尝试自己搭建一个推流服务器，为了简单方便采用SRS(Simple RTMP Server)开源流媒体服务器
 
-系统我使用的是centOS6.5，下载安装虚拟机和centOS可参考其他文章
+系统我使用的是centOS6.5，下载安装虚拟机和CentOS可参考其他文章
 
 SRS文档：[SRS](https://github.com/ossrs/srs/wiki/v1_CN_Build)
 

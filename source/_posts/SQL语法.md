@@ -74,8 +74,8 @@ select `code`,`name`,abbr,sex,birthday,checkin_date,checkout_date from inpatient
  	</update>
  ```
  
-### 查找过去七天的登陆数
- 为解决日期登陆数为空时不显示0条数据问题
+### 查找过去七天的登录数
+ 为解决日期登录数为空时不显示0条数据的问题
  
  ```
     CREATE TABLE num (i int);-- 创建一个表用来储存0-9的数字

@@ -11,7 +11,7 @@ tags:
 ### 使用ItChat库微信消息自动回复/pymysql保存数据库
 
 #### 前提
-注意登录网页微信只有老用户可以，新申请的微信号无法登录会出现以下提示：
+注意网页微信只有老用户才可以登录，新申请的微信号无法登录会出现以下提示：
 
 ```
 <error><ret>1203</ret><message>为了你的帐号安全，此微信号已不允许登录网页微信。
@@ -255,6 +255,3 @@ if __name__ == '__main__':
     itchat.run()
 ```
 [代码及数据库链接](https://github.com/zccguagua/python_demo/blob/master/wechat/SendMessage.py)
-
-
-

@@ -19,7 +19,7 @@ categories:
 [Hexo博客添加SEO-评论系统-阅读统计-站长统计 ](http://visugar.com/2017/08/01/20170801HexoPlugins/)
 
 ### 博客使用
-本博客使用 [Hexo](https://hexo.io/zh-cn/) 主题,所以部分方法适用于Hexo为主题的博客
+本博客适用以 [Hexo](https://hexo.io/zh-cn/) 主题,所以部分方法适用于Hexo为主题的博客
 
 在博客目录/myblog鼠标右键 Git Bash Here
 ```
@@ -93,7 +93,7 @@ widgets:
             src="//music.163.com/outchain/player?type=2&id=28285910&auto=1&height=66"></iframe>
 ```
 ### 添加导航栏
-1.在G:themes\hueman\languages\zh-CN.yml中添加英文对照
+1. 在G:\themes\hueman\languages\zh-CN.yml中添加英文对照
 
 ```
 index:
@@ -106,7 +106,7 @@ index:
     uncategorized: '未分类'
     tag: '标签：'
 ```
-2.在themes/hueman/_config.yml中
+2. 在themes/hueman/_config.yml中
 ```
 menu:
     Home: /
@@ -115,26 +115,26 @@ menu:
     About: /about/index.html
     Test: /test/test.html  #添加的导航栏html文件
 ```
-3.在sourse文件夹下新建文件夹test再新建test.html即可添加导航页面
+3. 在source文件夹下新建文件夹test再新建test.html即可添加导航页面
 
 
 ### 文章中插入音频和视频
-1.在cmd 安装两个插件
+1. 在cmd 安装两个插件
 ```
     hexo-tag-aplayer
     hexo-tag-dplayer
 ```
-2.在你本地安装博客的根目录下右击鼠标打开Git Bash ，运行如下两条命令来分别安装以上的两款插件：
+2. 在你本地安装博客的根目录下右击鼠标打开Git Bash ，运行如下两条命令来分别安装以上的两款插件：
 ```
 npm install hexo-tag-dplayer
 npm install hexo-tag-aplayer 
 ```
-3.使用
+3. 使用
 ```
 {% aplayer "歌名" "歌手" "url" "autoplay=false" %}
 {% dplayer key=value ... %}
 ```
-4.更新主题
+4. 更新主题
 ```
 npm outdated #检查插件更新
 更改package.json里面的版本号
@@ -145,17 +145,17 @@ hexo version #查看版本号
 
 [不蒜子](http://busuanzi.ibruce.info/)
 
-[不蒜子添加访问统计]{https://www.shuzhiduo.com/A/1O5E2lrGd7/}
-修改文章访问次数在article.ejs
+[不蒜子添加访问统计](https://www.shuzhiduo.com/A/1O5E2lrGd7/)
+在article.ejs中修改文章访问次数
 
 ### 阿里云域名绑定github博客
-1.ping 一下自己的博客地址 获得ip：
+1. ping 一下自己的博客地址 获得ip：
 ```
 ping zccguagua.github.io 
 ```
-2.打开阿里云的域名解析，填入刚刚的ip进行解析
-3.在自己的hexo项目source文件夹下添加CNAME文件，在文件填入自己的域名"zcccool.cn"
-4.在github上修改custom domin 设置自己的域名zcccool.cn
+2. 打开阿里云的域名解析，填入刚刚的ip进行解析
+3. 在自己的hexo项目source文件夹下添加CNAME文件，在文件填入自己的域名"zcccool.cn"
+4. 在github上修改custom domain 设置自己的域名zcccool.cn
 
 ### 百度收录
 [百度收录](https://cloud.tencent.com/developer/article/1858762)

@@ -62,7 +62,7 @@ DELETE 请求
   , @Query("sn") String sn);
 ```
 
-### 3.配置证书及拦截器及证书
+### 3.配置证书及拦截器
 ```
 //将证书放到raw目录下
 public static int[] certificates = new int[]{R.raw.zhengshu};
@@ -86,7 +86,7 @@ OkHttpClient.Builder builder = new OkHttpClient.Builder();
      builder.addInterceptor(commonInterceptor);
 ```
 
-项目域名备案期间，后台使用https+ip方式，并给出https证书.pem文件，要在retorfit框架加入证书。
+项目域名备案期间，后台使用https+ip方式，并给出https证书.pem文件，要在Retorfit框架中加入证书。
 
 证书类：
 ```
@@ -145,14 +145,14 @@ public class SslSocketFactory {
 注意：添加证书后会导致其他服务器的https无法访问，与后台沟通暂无解决方法，幸运的是其他https链接只使用一个，单独对这个链接使用未加证书的okhttp方法。备案成功后，即可去除证书，恢复原有访问方法。
 
 ### 4.请求参数复杂问题
-当请求参数为json字符串时 如 ?params = "{"identity":"123","name":"网二"}";时出现请求错误，原因"{","}"等符号和中文会在请求中被转换格式。
+当请求参数为json字符串时 如 ?params = "{"identity":"123","name":"网二"}";时会出现请求错误，原因"{","}"等符号和中文会在请求中被转换格式。
 解决方法：
 (1)GET请求发送json参数包含{}和中文可以使用对参数转码成utf-8,url拼接地址的形式,使用url作为参数：@Url String url
 ```
 String params="{"identity":"123","name":"网二"}"
    url=URL+"?params："+ URLEncoder.encode(params, "utf-8");//拼接url
 ```
-(2)POST请求加入下面即可：
+(2)POST请求加入以下内容即可：
  ```
   @Headers("Content-Type:application/x-www-form-urlencoded; charset=utf-8")
 ```

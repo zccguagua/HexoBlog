@@ -10,7 +10,7 @@ categories:
 
 [1.循环遍历元素并设置](#circulation)
 [2.EditText回车触发](#EditText)
-[4.图片下载](#imageDownload)
+[3.图片下载](#imageDownload)
 
 
 ### <span id="circulation">循环遍历元素并设置（直接子元素）</span>
@@ -319,4 +319,3 @@ public class BackgroundEvaluator implements TypeEvaluator {
     }
 }
 ```
-

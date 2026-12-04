@@ -20,7 +20,7 @@ V2Ray，是Victoria Raymond以及其社群团队开发的Project V下的一个�
 |-------------------------------------------------------------------------------------------|------|------|
 | [Shadowrocket（小火箭）](https://help.loliloli.live/jiao-cheng/ios/xiao-huo-jian-shadowrocket) | [IOS下载](https://apps.apple.com/us/app/shadowrocket/id932747118) |[配置教程]( https://maofun.com/671.html)|
 | Quantumult                                                                                | [IOS下载](https://apps.apple.com/us/app/quantumult/id1252015438) ||
-| Potasto Lite(免费)                                                                          | [IOS下载](https://apps.apple.com/us/app/potatso-lite/id1239860606) ||
+| Potatso Lite(免费)                                                                          | [IOS下载](https://apps.apple.com/us/app/potatso-lite/id1239860606) ||
 | [ShadowsocksR（SSR）](https://github.com/shadowsocks)                                       | [Windows下载](https://github.com/shadowsocks/shadowsocks-windows) |[配置教程]( https://v2xtls.org/shadowsocksr-ssr-windows%e5%ae%a2%e6%88%b7%e7%ab%af%e9%85%8d%e7%bd%ae%e6%95%99%e7%a8%8b/)|
 || [Android下载](https://github.com/shadowsocks/shadowsocks-android)                           |[配置教程]( https://v2xtls.org/shadowsocksr-ssr-windows%e5%ae%a2%e6%88%b7%e7%ab%af%e9%85%8d%e7%bd%ae%e6%95%99%e7%a8%8b/)|
 | [Qv2ray](https://qv2ray.net/lang/zh/)                                                     | [Linux、Windows、Mac](https://github.com/Qv2ray/Qv2ray) |[使用教程](https://qv2ray.net/lang/zh/getting-started/)|
@@ -36,7 +36,7 @@ V2Ray，是Victoria Raymond以及其社群团队开发的Project V下的一个�
 
 [参考地址](https://tlanyan.pp.ua/v2ray-clients-download/)
 
-2023年11月初 clash删库跑路，据说是本人晒出了一张京东订单，被找到了
+2023年11月初 clash删库跑路，据说是因为本人晒出了一张京东订单，被找到了
 
 [Clash删库始末及知识普及](https://clashwin.org/clashdelete/)
 

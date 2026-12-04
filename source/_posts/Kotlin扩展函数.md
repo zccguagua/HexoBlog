@@ -43,7 +43,7 @@ println(numbers.mapIndexedNotNull { idx, value -> if (idx == 0) null else value 
 
 ### <span id="function_02">合并(Zipping)</span>
 合并(Zipping) 变换, 将两个集合中相同位置的元素合并为 <font color=#FFA500>pair</font>. Kotlin 标准库中, 这个操作使用 zip() 扩展函数实现. 
-可以对一个集合或数组调用 zip() 函数, 参数是另一个集合(或数组), 返回值是 Pair 对象构成的 List. 接受者对象集合中的元素, 将成为这些 pair 中的第一个元素. 
+可以对一个集合或数组调用 zip() 函数, 参数是另一个集合(或数组), 返回值是 Pair 对象构成的 List. 接收者对象集合中的元素, 将成为这些 pair 中的第一个元素. 
 如果两个集合的大小不同, zip() 返回的结果只包含较小的那个集合大小; 较大的集合中的末尾元素不会出现在结果中. 
 zip() 也可以使用中缀形式调用, 也就是 a zip b.
 ```
@@ -154,7 +154,7 @@ println(numbers.joinToString(separator = " | ", prefix = "start: ", postfix = ":
 
 start: one | two | three | four: end
 ```
-对比较大的集合, 你可能需要指定 limit – 结果中包含的最大元素个数. 如果集合大小超过 limit 值, 所有超过的元素会被替换为 truncated 参数指定的值.
+对比较大的集合, 你可能需要指定 limit – 结果中包含的最大元素个数. 如果集合大小超过 limit 值, 所有超出的元素会被替换为 truncated 参数指定的值.
 
 ```
 对比较大的集合, 你可能需要指定 limit – 结果中包含的最大元素个数. 如果集合大小超过 limit 值, 所有超过的元素会被替换为 truncated 参数指定的值.
@@ -216,7 +216,7 @@ println(minusList)
 ### <span id="function_08">分组(Grouping)</span>
 Kotlin 标准库提供了扩展函数, 用于对集合中的元素进行分组操作. 最基本的函数是 <font color=#FFA500>groupBy()</font>, 它接受一个 lambda 函数为参数, 返回结果是一个 Map. <font color=#006e5f>在这个 map 中, 每个键(key)是 lambda 函数的一个返回结果, 与键(key)对应的值(value) 是一个 List, 其中包含返回这个结果的所有元素</font>. 这个函数的用途, 举例来说, <font color=#006e5f>我们可以对一个 String 组成的 list, 按字符串的首字母进行分组</font>.
 
-调用 groupBy() 函数时, 也可以使用另一个 lambda 函数作为第二个参数 – 这个函数负责对值进行变换. 象这样使用两个 lambda 函数调用 groupBy()时, 结果 map 中, 第一个参数(keySelector lambda 函数)负责生成键(key), 它对应的值(value) 则是由第二个参数(值转换 lambda 函数)产生的结果组成的 list, 而不是集合中原来元素组成的 list.
+调用 groupBy() 函数时, 也可以使用另一个 lambda 函数作为第二个参数 – 这个函数负责对值进行变换. 像这样使用两个 lambda 函数调用 groupBy()时, 结果 map 中, 第一个参数(keySelector lambda 函数)负责生成键(key), 它对应的值(value) 则是由第二个参数(值转换 lambda 函数)产生的结果组成的 list, 而不是集合中原来元素组成的 list.
 
 ```
 val numbers = listOf("one", "two", "three", "four", "five")

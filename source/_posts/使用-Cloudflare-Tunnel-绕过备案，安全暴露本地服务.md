@@ -136,7 +136,7 @@ cloudflared tunnel route dns xxx-tunnel xxx.yyy
 ```
 这条命令会自动在 Cloudflare DNS 中添加 CNAME 记录。
 
-⚠️ 注意：如果是在添加全新的主域名（如 abc.cn），不要用此命令，应手动在 Cloudflare 后台添加 CNAME 记录，指向 你的隧道UUID.cf-tunnel.xyz。
+⚠️ 注意：如果是添加全新的主域名（如 abc.cn），不要用此命令，应手动在 Cloudflare 后台添加 CNAME 记录，指向 你的隧道UUID.cf-tunnel.xyz。
 
 #### 第三步：删除旧的 A 记录
 在 Cloudflare 后台 DNS → 记录 中，删除所有指向服务器 IP 的 A 记录，只保留 CNAME 记录指向隧道。

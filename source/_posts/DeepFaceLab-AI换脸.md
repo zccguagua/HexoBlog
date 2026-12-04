@@ -17,7 +17,7 @@ tags:
 #### 使用
 软件教程[DeepFaceLab中文网](https://www.deepfaker.xyz/)这个网站有介绍
 
-软件解压后安装下图的顺序依次点击就可以
+软件解压后安照下图的顺序依次点击就可以
 ![DeepFaceLab](https://zccguagua.oss-cn-hangzhou.aliyuncs.com/images/blog/deepfacelab/deepfacelab_02.jpg "use")
 
 第6步是训练操作，是最耗时的操作，这一步会跳出预览窗口可以看到图中的黄蓝线（迭代曲线）、迭代数（Iter）。
@@ -28,15 +28,12 @@ tags:
 这一步可以保存，再次打开会继续上次的参数训练
 ![第7步](https://zccguagua.oss-cn-hangzhou.aliyuncs.com/images/blog/deepfacelab/deepfacelab_04.png "use")
 
-第7步是合并操作，根据弹出的操作提示可以操作调整合成的效果 
+第7步是合并操作，根据弹出的操作提示即可操作调整合成的效果 
 按x切换遮罩模式，
 按WS调整人脸的遮罩范围，
 按ED调整脸的边缘羽化，
 按TG调整人脸的清晰度分辨率，
-按/讲当前一张调整的参数覆盖到下一张的参数
+按/将当前一张调整的参数覆盖到下一张的参数
 
 合成效果
  {% dplayer "url=https://zccguagua.oss-cn-hangzhou.aliyuncs.com/images/blog/deepfacelab/deepfacelab_meidui.mp4" 'autoplay=false'  %}
-
-
-

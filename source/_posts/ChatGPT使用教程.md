@@ -42,12 +42,12 @@ categories:
 
 ### 在微信上迅速接入 ChatGPT，让它成为你最好的助手！
 
-首先确保你的微信是否能登录微信网页版
+首先确认你的微信是否能登录微信网页版
 [微信网页版](https://wx.qq.com/)
 
 项目地址:
 [wechat-chatgpt(github)](https://github.com/fuergaosi233/wechat-chatgpt)
-参考教程中方法,我使用Railway进行部署
+参考教程中的方法,我使用Railway进行部署
 [Railway](https://railway.app/new)
 <font color=#FFA500>注意:Railway内存只有500m,如果出现page crashed报错,很可能是内存问题。升级到开发者模式有8g内存</font>
 [项目Issues](https://github.com/fuergaosi233/wechat-chatgpt/issues/770)
@@ -59,7 +59,7 @@ docker部署方法未成功,待测
 [参考：chatgpt-web](https://github.com/Chanzhaoyu/chatgpt-web)
 部署到Railway后,点击项目-> setting -> Domains -> 可以创建一个访问地址，
 可以绑定自己的域名
-用免费的openai key，既可拥有自己的ChatGPT啦,
+用免费的openai key，即可拥有自己的ChatGPT啦,
 
 ### 微信公众号集成ChatGPT
 ps:railway微信公众号无法访问,我是搭在我的天翼云ubuntu上，需要开启clash代理，否则无法访问openai
@@ -112,4 +112,3 @@ railway注意端口填80，json编辑配置是无法使字符[]
 
 ### Midjourney 使用教程
 [midjourney 教程](https://www.bilibili.com/video/BV1kG4y1F7kY/?spm_id_from=333.880.my_history.page.click&vd_source=34740428362c1e9dfe3a72a6b2673264)
-

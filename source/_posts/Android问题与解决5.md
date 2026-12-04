@@ -12,21 +12,21 @@ categories:
 [1.关于ping外网问题](#question_01)
 [2.定时器的使用](#question_02)
 [3.线程及超时方法](#question_03)
-[3.线程池](#question_04)
+[4.线程池](#question_04)
 
 
 
 ### <span id="question_01">关于ping外网问题</span>
 
 需求：判断外网是否连接。
-问题：连接网线安卓设备中，在插上网线但是外网不通处于局域网时，isConnected依然返回true。
+问题：连接网线的安卓设备中，插上网线了但是外网不通处于局域网时，isConnected依然返回true。
 解决：需要判断外网是否通
 方法：采用pingIP的方法判断外网 
 ```
 Process process = Runtime.getRuntime().exec("ping -c 3 -w 100 8.8.8.8);
 //-c 是指ping的次数 3是指ping 3次 ，-w 100  以秒为单位指定超时间隔，是指超时时间为100秒 
 ```
-但是此方法使用一直无效，
+但是此方法一直无效，
 在stackoverflow找到解决方法：加/system/bin/ping
 Process process = Runtime.getRuntime().exec("/system/bin/ping -c 3 -w 100 www.baidu.com");
 
