@@ -9,7 +9,7 @@ categories:
 ![](https://zccguagua.oss-cn-hangzhou.aliyuncs.com/images/games/ylgy01.png "羊了个羊")
 
 ## iOS版本TVBox
-家里的电视可以用TVBox来看电影电视，Android手机也是可以安装TVBox的，那么iOS手机是不是也能安装类似的App来使用呢？
+家里的电视可以用TVBox来看电影电视，Android手机也可以安装TVBox来使用，那么iOS手机是不是也能安装类似的App来使用呢？
 
 可以，但比Android麻烦得多。
 
@@ -19,7 +19,6 @@ iOS是一个闭源系统，限制很多：
 - 只能从App Store安装应用，没有Android那样"允许未知来源"的开关；
 - 所有App必须经过Apple签名（代码签名+描述文件），没有签名的`.ipa`装不上；
 - App Store审核不允许这类影视聚合App上架，所以只能侧载（sideload）；
-- iOS不能直接运行Android的APK，TVBox是Android应用，需要有人单独开发iOS端的替代品。
 
 在GitHub上是有类似的开源项目的，我搜到了两个空壳：
 
@@ -69,11 +68,12 @@ iOS是一个闭源系统，限制很多：
 如果托盘没有图标或识别不到手机，可以尝试以管理员身份运行AltServer。
 
 ### 安装TVBox ipa文件到iOS手机端
-1. 手机端安装（推荐）：先把`.ipa`文件传到手机上（隔空投送/AirDrop、iCloud云盘或聊天工具保存到"文件"），打开AltStore → My Apps（我的应用）→ 点击右上角`+` → 选择`.ipa`文件，输入Apple ID密码等待安装
-2. 电脑端安装：右键托盘中的AltServer图标 → `Sideload .ipa` → 选择手机和`.ipa`文件
+1. 手机端安装（推荐）：电脑保持开机并运行AltServer，手机和电脑连接**同一个WiFi**（不用插线；如果WiFi下找不到AltServer，再用数据线连电脑）。先把`.ipa`文件传到手机上（AirDrop隔空投送、iCloud云盘或聊天工具保存到"文件"），打开AltStore → My Apps（我的应用）→ 点击右上角`+` → 选择`.ipa`文件，输入Apple ID密码等待安装
+2. 电脑端安装（临时备用）：按住`Shift`点击托盘中的AltServer图标 → `Sideload .ipa` → 选择手机和`.ipa`文件，输入Apple ID密码等待安装
 
 注意：
 
+- **电脑端`Sideload .ipa`安装的应用不会显示在手机AltStore的My Apps（我的应用）中，无法自动续签**，7天后过期需要用AltServer重新Sideload一次；想长期使用，请用上面的手机端方式安装
 - `.ipa`存储路径不要有**中文**或特殊字符（踩坑过），建议放在纯英文路径下
 - 手机上弹出提示时，到 设置 → 通用 → VPN与设备管理 中允许/信任
 - 稍等一会即可安装成功
