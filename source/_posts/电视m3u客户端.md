@@ -32,11 +32,11 @@ NPlayer Lite 免费
 [kodi设置中文](http://www.kodiplayer.cn/course/2864.html)
 ~~[我的电视](https://github.com/lizongying/my-tv)已失效~~
 ~~[灵犀直播](http://www.962.net/azsoft/604465.html) 不用配直播源 已失效~~
-[ourtv](https://github.com/andandroidor/ourtv)
+~~[ourtv](https://github.com/andandroidor/ourtv)失效~~
 [IPTV](https://iptvproapp.com/iptv-pro/)
 [CCTV_Viewer](https://github.com/Eanya-Tonic/CCTV_Viewer)
 [TVBox](https://github.com/o0HalfLife0o/TVBoxOSC)
-[TVBox点播源](https://cdn.teyonds.com/MeowTV)
+~~[TVBox点播源](https://cdn.teyonds.com/MeowTV)~~
 ### windows端
 PotPlayer,
 VLC
