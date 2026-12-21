@@ -6,7 +6,7 @@ tags:
 categories:
   - 知识
 ---
-![](https://zccguagua.oss-cn-hangzhou.aliyuncs.com/images/games/ylgy01.png "羊了个羊")
+![](https://zccai.dpdns.org/images/2612/altstore_ios.jpg "iOS")
 
 ## iOS版本TVBox
 家里的电视可以用TVBox来看电影电视，Android手机也可以安装TVBox来使用，那么iOS手机是不是也能安装类似的App来使用呢？
